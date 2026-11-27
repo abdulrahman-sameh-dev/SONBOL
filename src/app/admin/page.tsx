@@ -1,3 +1,4 @@
+import Brand from "@/app/Brand";
 import { getT } from "@/lib/i18n";
 import LangSwitch from "@/app/LangSwitch";
 import Link from "next/link";
@@ -19,7 +20,7 @@ export default async function Home() {
   const canCreate = me.role === "admin" || me.role === "ops";
   const counts: Record<string, number> = {};
   for (const c of cases) { const st = currentStage(c.gates as Gate[]); counts[st] = (counts[st] ?? 0) + 1; }
-  return (<><header><b>{t("سنبل")}</b><span>{me.name} ({me.role})
+  return (<><header><Brand name={t("سنبل")} href="/admin" /><span>{me.name} ({me.role})
     {(me.role === "admin" || me.role === "ops") && <> · <Link href="/kpi">{t("المؤشرات")}</Link></>}
     {me.role === "admin" && <> · <Link href="/users">{t("المستخدمون")}</Link></>}
     <LangSwitch /> <form action={logout} style={{ display: "inline" }}> <button className="alt">{t("خروج")}</button></form></span></header>

@@ -1,3 +1,4 @@
+import Brand from "@/app/Brand";
 import { getT, getLang } from "@/lib/i18n";
 import { copy } from "@/lib/copy";
 import LangSwitch from "@/app/LangSwitch";
@@ -17,7 +18,7 @@ export default async function Status({ params }: { params: Promise<{ token: stri
   let c = req?.case_id ? (await db.query("SELECT c.id, c.code, f.owner_name FROM cases c JOIN farms f ON f.id=c.farm_id WHERE c.id=$1", [req.case_id]))[0]
     : (await db.query("SELECT c.id, c.code, f.owner_name FROM cases c JOIN farms f ON f.id=c.farm_id WHERE c.status_token=$1", [token]))[0];
   if (!c && !req) notFound();
-  const top = <div className="top"><Link href="/">{c0("brand")}</Link><LangSwitch /></div>;
+  const top = <div className="top"><Brand name={c0("brand")} /><LangSwitch /></div>;
   if (!c) {
     const key = req.status === "closed" ? "st_closed" : req.status === "contacted" ? "st_contacted" : "st_new";
     return (<div className="pub">{top}<h1>{c0("st_title")} {req.code}</h1><p>{req.name}</p><div className="step">{c0(key)}</div></div>);

@@ -1,3 +1,4 @@
+import Brand from "@/app/Brand";
 import Link from "next/link";
 import LangSwitch from "@/app/LangSwitch";
 import { getLang } from "@/lib/i18n";
@@ -10,7 +11,7 @@ export default async function RequestPage({ searchParams }: { searchParams: Prom
   const lang = await getLang(); const c = copy(lang);
   const ek = err ? (`err_${err}` as CopyKey) : null;
   return (<div className="pub">
-    <div className="top"><Link href="/">{c("brand")}</Link><LangSwitch /></div>
+    <div className="top"><Brand name={c("brand")} /><LangSwitch /></div>
     <h1>{c("form_title")}</h1><p>{c("form_sub")}</p>
     {ek && <div className="err">{c(ek)}</div>}
     <form action={submitRequest}>
