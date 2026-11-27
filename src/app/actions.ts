@@ -27,13 +27,13 @@ export async function login(f: FormData) {
   const [u] = await db.query("SELECT id, password_hash FROM users WHERE lower(email)=lower($1) AND active", [s(f, "email")]);
   if (!u || !verifyPassword(String(f.get("password") ?? ""), u.password_hash)) redirect("/login?err=1");
   (await cookies()).set("sonbol_session", makeSession(u.id), { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 7 * 86400 });
-  redirect("/");
+  redirect("/admin");
 }
 export async function logout() { (await cookies()).delete("sonbol_session"); redirect("/login"); }
 
 export async function addUser(f: FormData) {
   const me = await requireUser();
-  if (me.role !== "admin") redirect("/");
+  if (me.role !== "admin") redirect("/admin");
   const db = await getDb();
   await db.query("INSERT INTO users(name,email,password_hash,role) VALUES ($1,$2,$3,$4)", [s(f, "name"), s(f, "email").toLowerCase(), hashPassword(String(f.get("password"))), s(f, "role")]);
   await audit(db, me.id, "create", "user", null, { email: s(f, "email") });
@@ -52,7 +52,7 @@ export async function newCase(f: FormData) {
   const [{ n: pn }] = await db.query("SELECT count(*)::int n FROM plots");
   const [p] = await db.query("INSERT INTO plots(farm_id, code, crop, variety, growth_stage, irrigation, area_feddan) VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING id", [farmId, `P-${String(pn + 1).padStart(4, "0")}`, s(f, "crop"), s(f, "variety"), s(f, "growth_stage"), s(f, "irrigation"), s(f, "area_feddan") || null]);
   let id = 0;
-  try { id = await createCase(db, me, farmId, p.id, (s(f, "package") || "standard") as any); } catch (e) { if (e instanceof PermissionError) redirect("/?err=1"); throw e; }
+  try { id = await createCase(db, me, farmId, p.id, (s(f, "package") || "standard") as any); } catch (e) { if (e instanceof PermissionError) redirect("/admin?err=1"); throw e; }
   redirect(`/cases/${id}`);
 }
 
@@ -153,16 +153,44 @@ export async function setLang(f: FormData) {
 }
 
 export async function resetUserPassword(f: FormData) {
-  const me = await requireUser(); if (me.role !== "admin") redirect("/");
+  const me = await requireUser(); if (me.role !== "admin") redirect("/admin");
   const { resetPassword, UserAdminError } = await import("@/lib/users");
   try { await resetPassword(await getDb(), me.id, Number(s(f, "user_id")), String(f.get("password") ?? "")); }
   catch (e) { if (e instanceof UserAdminError) redirect(`/users?err=${encodeURIComponent(e.message)}`); throw e; }
   redirect("/users?ok=1");
 }
 export async function toggleUserActive(f: FormData) {
-  const me = await requireUser(); if (me.role !== "admin") redirect("/");
+  const me = await requireUser(); if (me.role !== "admin") redirect("/admin");
   const { setActive, UserAdminError } = await import("@/lib/users");
   try { await setActive(await getDb(), me.id, Number(s(f, "user_id")), s(f, "active") === "1"); }
   catch (e) { if (e instanceof UserAdminError) redirect(`/users?err=${encodeURIComponent(e.message)}`); throw e; }
   redirect("/users");
+}
+
+export async function submitRequest(f: FormData) {
+  if (s(f, "website")) redirect("/"); // honeypot: bots fill the hidden field
+  const { createRequest, RequestError } = await import("@/lib/requests");
+  const db = await getDb();
+  let token: string;
+  try {
+    ({ token } = await createRequest(db, { name: s(f, "name"), phone: s(f, "phone"), governorate: s(f, "governorate"), village: s(f, "village"), area_feddan: s(f, "area_feddan"), crop: s(f, "crop"), irrigation: s(f, "irrigation"), concern: s(f, "concern"), consent: b(f, "consent"), lang: s(f, "lang") }));
+  } catch (e) {
+    if (e instanceof RequestError) redirect(`/request?err=${e.field}`);
+    throw e;
+  }
+  redirect(`/request/done?t=${token}`);
+}
+
+export async function convertRequestAction(f: FormData) {
+  const me = await requireUser(); if (me.role !== "admin" && me.role !== "ops") redirect("/admin");
+  const { convertRequest } = await import("@/lib/requests");
+  const id = await convertRequest(await getDb(), me.id, Number(s(f, "id")));
+  redirect(`/cases/${id}`);
+}
+
+export async function setRequestStatus(f: FormData) {
+  const me = await requireUser(); if (me.role !== "admin" && me.role !== "ops") redirect("/admin");
+  const st = s(f, "status"); if (!["new", "contacted", "closed"].includes(st)) redirect("/admin");
+  await (await getDb()).query("UPDATE farm_requests SET status=$2 WHERE id=$1 AND case_id IS NULL", [Number(s(f, "id")), st]);
+  revalidatePath("/admin"); redirect("/admin");
 }

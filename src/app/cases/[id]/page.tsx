@@ -34,7 +34,7 @@ export default async function CasePage({ params, searchParams }: { params: Promi
   const hidden = (n: string, v: string | number) => <input type="hidden" name={n} value={v} />;
   const allowSelf = process.env.ALLOW_SELF_APPROVAL === "true";
 
-  return (<><header><Link href="/">← {t("الحالات")}</Link><b>{c.code}</b><LangSwitch /></header><main>
+  return (<><header><Link href="/admin">← {t("الحالات")}</Link><b>{c.code}</b><LangSwitch /></header><main>
     {err && <div className="err">{t(err)}</div>}
     <section><h1>{c.owner_name} · {c.farm_code}/{c.plot_code}</h1>
       <p>{c.village} · {c.crop} {c.variety} · {c.growth_stage} · {t("ري")}: {c.irrigation} · {c.area_feddan ?? "?"} {t("فدان")} · {t("باقة")} {c.package}</p>

@@ -12,7 +12,7 @@ const EXPORTS = ["cases", "samples", "lab_reports", "recommendations", "orders",
 
 export default async function Kpi() {
   const me = await requireUser(); const t = await getT();
-  if (!["admin", "ops"].includes(me.role)) redirect("/");
+  if (!["admin", "ops"].includes(me.role)) redirect("/admin");
   const k = await computeKpis(await getDb());
   const v = (x: number | null, unit = "") => (x === null ? t("لا توجد بيانات بعد") : `${x}${unit}`);
   const rows: [string, string][] = [
@@ -26,7 +26,7 @@ export default async function Kpi() {
     [t("زمن حل الشكاوى"), v(k.complaint_resolution_days, " " + t("يوم"))],
     [t("المتابعات (الكل / المنجزة / المتأخرة)"), `${k.followups_total} / ${k.followups_done} / ${k.followups_overdue}`],
   ];
-  return (<><header><Link href="/">← {t("الحالات")}</Link><b>{t("المؤشرات")}</b><LangSwitch /></header><main>
+  return (<><header><Link href="/admin">← {t("الحالات")}</Link><b>{t("المؤشرات")}</b><LangSwitch /></header><main>
     <section><p>{t("كل الأرقام محسوبة من التواريخ المسجلة فقط. لا توجد أهداف حتى يتوفر خط أساس.")}</p>
       <h2>{t("البوابات")}</h2><div className="chips">{GATES.map((g) => <span key={g} className="chip">{g} {t(GATE_LABELS_AR[g])}: {k.gate_counts[g] ?? 0}</span>)}</div></section>
     <section><table><tbody>{rows.map(([a, b]) => <tr key={a}><td>{a}</td><td><b>{b}</b></td></tr>)}</tbody></table></section>

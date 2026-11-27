@@ -7,10 +7,10 @@ import { getT } from "@/lib/i18n";
 import LangSwitch from "@/app/LangSwitch";
 export const dynamic = "force-dynamic";
 export default async function Users({ searchParams }: { searchParams: Promise<{ err?: string; ok?: string }> }) {
-  const me = await requireUser(); const t = await getT(); if (me.role !== "admin") redirect("/");
+  const me = await requireUser(); const t = await getT(); if (me.role !== "admin") redirect("/admin");
   const { err, ok } = await searchParams;
   const users = await (await getDb()).query("SELECT id, name, email, role, active FROM users ORDER BY id");
-  return (<><header><Link href="/">← {t("الحالات")}</Link><b>{t("المستخدمون")}</b><LangSwitch /></header><main>
+  return (<><header><Link href="/admin">← {t("الحالات")}</Link><b>{t("المستخدمون")}</b><LangSwitch /></header><main>
     {err && <div className="err">{t(err)}</div>}{ok && <div className="chip ok">{t("تم تغيير كلمة المرور")}</div>}
     <section><table><thead><tr><th>{t("الاسم")}</th><th>{t("البريد")}</th><th>{t("الدور")}</th><th>{t("الحالة")}</th><th>{t("كلمة مرور جديدة")}</th><th></th></tr></thead><tbody>{users.map((u) => <tr key={u.id}>
       <td>{u.name}</td><td>{u.email}</td><td>{u.role}</td><td>{u.active ? t("نشط") : t("معطل")}</td>

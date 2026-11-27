@@ -3,6 +3,11 @@ import { cookies } from "next/headers";
 // Source strings in the UI are Arabic. English is the default language for now; Arabic (RTL) is one click away.
 export type Lang = "en" | "ar";
 export const EN: Record<string, string> = {
+  "طلبات المزارعين الأخيرة": "Recent farmer requests (self-submitted)",
+  "فتح الحالة": "Open case",
+  "تحويل إلى حالة": "Convert to case",
+  "تم التواصل": "Mark contacted",
+  "لا توجد طلبات جديدة": "No new requests",
   "كلمة المرور قصيرة": "Password is too short (10+ characters)",
   "المستخدم غير موجود": "User not found",
   "لا يمكنك تعطيل حسابك": "You cannot deactivate your own account",
