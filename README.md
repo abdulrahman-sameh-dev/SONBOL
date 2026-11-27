@@ -16,3 +16,5 @@ Admin: reset passwords, deactivate users. KPIs at `/kpi` (timestamps only, no ta
 - If `.pglite` is damaged (a run was killed halfway): stop everything, delete the `.pglite` folder, run the seed again. Local data is lost, so do this only on test data.
 - If the page does not open: the address is http://localhost:3000. If port 3000 is taken, run `npm run dev -- -p 3100` and open that port.
 - Stale lock: if you see "another instance of next dev", delete the `.next` folder and start again.
+- Dev server prints "Ready" and then returns to the prompt with no error: first run `npm run dev; echo "exit: $status"` (fish) or `echo "exit: $?"` (bash) to see the exit code. Then try `npm run dev:webpack` (same app without Turbopack), or `npm run local` (production build and start, then open http://localhost:3000).
+- On WSL keep the project inside the Linux home (for example `~/SONBOL`), not under `/mnt/d` or `/mnt/c`. File watching and file locks on mounted Windows drives are unreliable. If `node_modules` was installed from Windows, run `rm -rf node_modules .next && npm install` inside WSL.
