@@ -1,3 +1,4 @@
+import Brand from "@/app/Brand";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getDb } from "@/lib/db";
@@ -26,7 +27,7 @@ export default async function Kpi() {
     [t("زمن حل الشكاوى"), v(k.complaint_resolution_days, " " + t("يوم"))],
     [t("المتابعات (الكل / المنجزة / المتأخرة)"), `${k.followups_total} / ${k.followups_done} / ${k.followups_overdue}`],
   ];
-  return (<><header><Link href="/admin">← {t("الحالات")}</Link><b>{t("المؤشرات")}</b><LangSwitch /></header><main>
+  return (<><header><Brand name="" href="/admin" /><Link href="/admin">← {t("الحالات")}</Link><b>{t("المؤشرات")}</b><LangSwitch /></header><main>
     <section><p>{t("كل الأرقام محسوبة من التواريخ المسجلة فقط. لا توجد أهداف حتى يتوفر خط أساس.")}</p>
       <h2>{t("البوابات")}</h2><div className="chips">{GATES.map((g) => <span key={g} className="chip">{g} {t(GATE_LABELS_AR[g])}: {k.gate_counts[g] ?? 0}</span>)}</div></section>
     <section><table><tbody>{rows.map(([a, b]) => <tr key={a}><td>{a}</td><td><b>{b}</b></td></tr>)}</tbody></table></section>

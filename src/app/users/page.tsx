@@ -1,3 +1,4 @@
+import Brand from "@/app/Brand";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getDb } from "@/lib/db";
@@ -10,7 +11,7 @@ export default async function Users({ searchParams }: { searchParams: Promise<{ 
   const me = await requireUser(); const t = await getT(); if (me.role !== "admin") redirect("/admin");
   const { err, ok } = await searchParams;
   const users = await (await getDb()).query("SELECT id, name, email, role, active FROM users ORDER BY id");
-  return (<><header><Link href="/admin">← {t("الحالات")}</Link><b>{t("المستخدمون")}</b><LangSwitch /></header><main>
+  return (<><header><Brand name="" href="/admin" /><Link href="/admin">← {t("الحالات")}</Link><b>{t("المستخدمون")}</b><LangSwitch /></header><main>
     {err && <div className="err">{t(err)}</div>}{ok && <div className="chip ok">{t("تم تغيير كلمة المرور")}</div>}
     <section><table><thead><tr><th>{t("الاسم")}</th><th>{t("البريد")}</th><th>{t("الدور")}</th><th>{t("الحالة")}</th><th>{t("كلمة مرور جديدة")}</th><th></th></tr></thead><tbody>{users.map((u) => <tr key={u.id}>
       <td>{u.name}</td><td>{u.email}</td><td>{u.role}</td><td>{u.active ? t("نشط") : t("معطل")}</td>
