@@ -19,6 +19,7 @@ export default async function Home() {
   const counts: Record<string, number> = {};
   for (const c of cases) { const st = currentStage(c.gates as Gate[]); counts[st] = (counts[st] ?? 0) + 1; }
   return (<><header><b>{t("سنبل")}</b><span>{me.name} ({me.role})
+    {(me.role === "admin" || me.role === "ops") && <> · <Link href="/kpi">{t("المؤشرات")}</Link></>}
     {me.role === "admin" && <> · <Link href="/users">{t("المستخدمون")}</Link></>}
     <LangSwitch /> <form action={logout} style={{ display: "inline" }}> <button className="alt">{t("خروج")}</button></form></span></header>
     <main>

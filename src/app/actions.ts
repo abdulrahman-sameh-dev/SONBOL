@@ -151,3 +151,18 @@ export async function setLang(f: FormData) {
   (await cookies()).set("lang", String(f.get("lang")) === "ar" ? "ar" : "en", { path: "/", maxAge: 365 * 86400, sameSite: "lax" });
   revalidatePath("/", "layout");
 }
+
+export async function resetUserPassword(f: FormData) {
+  const me = await requireUser(); if (me.role !== "admin") redirect("/");
+  const { resetPassword, UserAdminError } = await import("@/lib/users");
+  try { await resetPassword(await getDb(), me.id, Number(s(f, "user_id")), String(f.get("password") ?? "")); }
+  catch (e) { if (e instanceof UserAdminError) redirect(`/users?err=${encodeURIComponent(e.message)}`); throw e; }
+  redirect("/users?ok=1");
+}
+export async function toggleUserActive(f: FormData) {
+  const me = await requireUser(); if (me.role !== "admin") redirect("/");
+  const { setActive, UserAdminError } = await import("@/lib/users");
+  try { await setActive(await getDb(), me.id, Number(s(f, "user_id")), s(f, "active") === "1"); }
+  catch (e) { if (e instanceof UserAdminError) redirect(`/users?err=${encodeURIComponent(e.message)}`); throw e; }
+  redirect("/users");
+}
