@@ -146,3 +146,8 @@ export async function closeIssue(f: FormData) {
     await audit(db, me.id, "close", "issue", Number(s(f, "issue_id")));
   });
 }
+
+export async function setLang(f: FormData) {
+  (await cookies()).set("lang", String(f.get("lang")) === "ar" ? "ar" : "en", { path: "/", maxAge: 365 * 86400, sameSite: "lax" });
+  revalidatePath("/", "layout");
+}

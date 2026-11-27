@@ -6,4 +6,4 @@ Stack: Next.js (TypeScript, Arabic RTL) + Postgres. Free tiers only. Local dev u
 
 Hard rule: no recommendation reaches a farmer before a qualified engineer approves it (gate G3). Gates: G1 sample accepted, G2 lab report accepted, G3 recommendation approved, G4 product accepted, G5 order released, G6 case closed.
 
-Status: work in progress. See `src/lib/gates.ts` and `migrations/001_init.sql`.
+UI: English by default with an Arabic (RTL) switch in the header. Farmer status link at `/s/<token>`, no farmer login.

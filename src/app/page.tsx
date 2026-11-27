@@ -1,3 +1,5 @@
+import { getT } from "@/lib/i18n";
+import LangSwitch from "@/app/LangSwitch";
 import Link from "next/link";
 import { getDb } from "@/lib/db";
 import { requireUser } from "@/lib/session";
@@ -7,6 +9,7 @@ export const dynamic = "force-dynamic";
 
 export default async function Home() {
   const me = await requireUser();
+  const t = await getT();
   const db = await getDb();
   const cases = await db.query(`SELECT c.id, c.code, c.package, c.created_at, f.owner_name, f.village, p.crop,
     COALESCE((SELECT array_agg(gate) FROM case_gates g WHERE g.case_id=c.id), '{}') AS gates
@@ -15,25 +18,25 @@ export default async function Home() {
   const canCreate = me.role === "admin" || me.role === "ops";
   const counts: Record<string, number> = {};
   for (const c of cases) { const st = currentStage(c.gates as Gate[]); counts[st] = (counts[st] ?? 0) + 1; }
-  return (<><header><b>سنبل</b><span>{me.name} ({me.role})
-    {me.role === "admin" && <> · <Link href="/users">المستخدمون</Link></>}
-    <form action={logout} style={{ display: "inline" }}> <button className="alt">خروج</button></form></span></header>
+  return (<><header><b>{t("سنبل")}</b><span>{me.name} ({me.role})
+    {me.role === "admin" && <> · <Link href="/users">{t("المستخدمون")}</Link></>}
+    <LangSwitch /> <form action={logout} style={{ display: "inline" }}> <button className="alt">{t("خروج")}</button></form></span></header>
     <main>
-      <section><h2>الحالات حسب المرحلة التالية</h2><div className="chips">
-        {GATES.map((g) => <span className="chip" key={g}>{g} {GATE_LABELS_AR[g]}: {counts[g] ?? 0}</span>)}
-        <span className="chip ok">مغلقة: {counts.DONE ?? 0}</span></div></section>
-      <section><h2>الحالات</h2><table><thead><tr><th>الكود</th><th>المزارع</th><th>القرية</th><th>المحصول</th><th>الباقة</th><th>المرحلة</th></tr></thead><tbody>
-        {cases.map((c) => { const st = currentStage(c.gates as Gate[]); return (<tr key={c.id}><td><Link href={`/cases/${c.id}`}>{c.code}</Link></td><td>{c.owner_name}</td><td>{c.village}</td><td>{c.crop}</td><td>{c.package}</td><td>{st === "DONE" ? "مغلقة" : `${st} ${GATE_LABELS_AR[st]}`}</td></tr>); })}
-        {cases.length === 0 && <tr><td colSpan={6}>لا توجد حالات بعد</td></tr>}</tbody></table></section>
-      {canCreate && <section><h2>حالة جديدة</h2><form action={newCase}>
-        <label>مزرعة موجودة<select name="farm_id"><option value="">مزرعة جديدة</option>{farms.map((f) => <option key={f.id} value={f.id}>{f.code} {f.owner_name}</option>)}</select></label>
-        <label>اسم المزارع (لمزرعة جديدة)<input name="owner_name" /></label>
-        <label>الهاتف<input name="phone" /></label><label>القرية<input name="village" /></label>
-        <label><input type="checkbox" name="consent" style={{ width: "auto" }} /> موافقة المزارع على التسجيل والتواصل</label>
-        <label>المحصول<input name="crop" /></label><label>الصنف<input name="variety" /></label>
-        <label>مرحلة النمو<input name="growth_stage" /></label><label>الري<input name="irrigation" /></label>
-        <label>المساحة (فدان)<input name="area_feddan" type="number" step="0.01" /></label>
-        <label>الباقة<select name="package"><option value="basic">Basic تحليل تربة</option><option value="standard">Standard تحليل + توصية</option><option value="premium">Premium + توريد ومتابعة</option></select></label>
-        <button>إنشاء</button></form></section>}
+      <section><h2>{t("الحالات حسب المرحلة التالية")}</h2><div className="chips">
+        {GATES.map((g) => <span className="chip" key={g}>{g} {t(GATE_LABELS_AR[g])}: {counts[g] ?? 0}</span>)}
+        <span className="chip ok">{t("مغلقة")}: {counts.DONE ?? 0}</span></div></section>
+      <section><h2>{t("الحالات")}</h2><table><thead><tr><th>{t("الكود")}</th><th>{t("المزارع")}</th><th>{t("القرية")}</th><th>{t("المحصول")}</th><th>{t("الباقة")}</th><th>{t("المرحلة")}</th></tr></thead><tbody>
+        {cases.map((c) => { const st = currentStage(c.gates as Gate[]); return (<tr key={c.id}><td><Link href={`/cases/${c.id}`}>{c.code}</Link></td><td>{c.owner_name}</td><td>{c.village}</td><td>{c.crop}</td><td>{c.package}</td><td>{st === "DONE" ? t("مغلقة") : `${st} ${t(GATE_LABELS_AR[st])}`}</td></tr>); })}
+        {cases.length === 0 && <tr><td colSpan={6}>{t("لا توجد حالات بعد")}</td></tr>}</tbody></table></section>
+      {canCreate && <section><h2>{t("حالة جديدة")}</h2><form action={newCase}>
+        <label>{t("مزرعة موجودة")}<select name="farm_id"><option value="">{t("مزرعة جديدة")}</option>{farms.map((f) => <option key={f.id} value={f.id}>{f.code} {f.owner_name}</option>)}</select></label>
+        <label>{t("اسم المزارع (لمزرعة جديدة)")}<input name="owner_name" /></label>
+        <label>{t("الهاتف")}<input name="phone" /></label><label>{t("القرية")}<input name="village" /></label>
+        <label><input type="checkbox" name="consent" style={{ width: "auto" }} /> {t("موافقة المزارع على التسجيل والتواصل")}</label>
+        <label>{t("المحصول")}<input name="crop" /></label><label>{t("الصنف")}<input name="variety" /></label>
+        <label>{t("مرحلة النمو")}<input name="growth_stage" /></label><label>{t("الري")}<input name="irrigation" /></label>
+        <label>{t("المساحة (فدان)")}<input name="area_feddan" type="number" step="0.01" /></label>
+        <label>{t("الباقة")}<select name="package"><option value="basic">Basic {t("تحليل تربة")}</option><option value="standard">Standard {t("تحليل + توصية")}</option><option value="premium">Premium + {t("توريد ومتابعة")}</option></select></label>
+        <button>{t("إنشاء")}</button></form></section>}
     </main></>);
 }
