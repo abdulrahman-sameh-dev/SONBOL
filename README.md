@@ -9,3 +9,10 @@ Hard rule: no recommendation reaches a farmer before a qualified engineer approv
 UI: English by default with an Arabic (RTL) switch in the header. Farmer status link at `/s/<token>`, no farmer login.
 
 Admin: reset passwords, deactivate users. KPIs at `/kpi` (timestamps only, no targets). CSV export at `/api/export/<cases|samples|lab_reports|recommendations|orders|follow_ups|issues|audit>` (admin and ops).
+
+## Troubleshooting local run
+- Needs Node 20.9 or newer (`node -v`). Older Node makes `npm run dev` exit immediately.
+- Run only one `npm run dev` at a time, and do not run `db:seed` while the dev server is running (the embedded database in `.pglite` can only be opened by one process). Stop the server with Ctrl+C, seed, then start it again.
+- If `.pglite` is damaged (a run was killed halfway): stop everything, delete the `.pglite` folder, run the seed again. Local data is lost, so do this only on test data.
+- If the page does not open: the address is http://localhost:3000. If port 3000 is taken, run `npm run dev -- -p 3100` and open that port.
+- Stale lock: if you see "another instance of next dev", delete the `.next` folder and start again.
