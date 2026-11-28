@@ -55,6 +55,12 @@ const C = {
   e_check1: { en: "Lab report attached and readable", ar: "تقرير المعمل مرفق وواضح" }, e_check2: { en: "Sample chain of custody complete", ar: "سلسلة تتبع العينة مكتملة" }, e_check3: { en: "All recommendation sections written", ar: "كل أقسام التوصية مكتوبة" },
   e_btn: { en: "Approve and release to farmer", ar: "اعتماد وإرسال للمزارع" }, e_note: { en: "Only an engineer account can approve. Until then the farmer sees nothing.", ar: "حساب المهندس بس هو اللي يقدر يعتمد. وقبل كده المزارع مبيشوفش حاجة." },
   d_follow: { en: "6. Follow-up and farm record", ar: "6. المتابعة وسجل المزرعة" }, d_follow_txt: { en: "Follow-up dates and notes are saved on the farm record, so the next season starts from history.", ar: "مواعيد المتابعة والملاحظات بتتسجل في سجل المزرعة، فالموسم الجاي بيبدأ من التاريخ." },
+  b_copy_link: { en: "Copy link", ar: "نسخ الرابط" }, b_copy_code: { en: "Copy code", ar: "نسخ الكود" }, b_copied: { en: "Copied", ar: "تم النسخ" },
+  b_wa: { en: "Share on WhatsApp", ar: "مشاركة على واتساب" }, b_pdf: { en: "Save as PDF / print", ar: "حفظ PDF / طباعة" },
+  wa_text: { en: "My Sonbol soil analysis request. Code:", ar: "طلب تحليل التربة بتاعي في سُنبُل. الكود:" },
+  r_title: { en: "Sonbol request receipt", ar: "إيصال طلب سُنبُل" }, r_scan: { en: "Scan to open your status page", ar: "امسح الكود لفتح صفحة المتابعة" },
+  r_hint: { en: "In the print window choose \"Save as PDF\".", ar: "في نافذة الطباعة اختار \"حفظ كـ PDF\"." }, r_back: { en: "Back to status", ar: "رجوع للمتابعة" },
+  r_date: { en: "Requested on", ar: "تاريخ الطلب" },
 } as const;
 export type CopyKey = keyof typeof C;
 export const copy = (lang: Lang) => (k: CopyKey) => C[k][lang];
