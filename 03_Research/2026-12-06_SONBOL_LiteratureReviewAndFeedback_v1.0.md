@@ -26,7 +26,16 @@ Additional gaps the team found in its own audit, recorded honestly:
 | Written test plan, test cases and bug log | Closed in this pack (`05_Testing/`), manual rows not yet run |
 | User manual | Draft only (`06_Reports/`) |
 | Claimed requirement statuses without evidence | Corrected: only REQ-004 and REQ-005 are fully verified by automated tests |
-| Market sizing with no source | Labelled as team area-based estimates; the source and method are still missing |
+| Market sizing with no source | The cultivated-area figure is now sourced (10.44 million feddan, CAPMAS 2023). The SAM and the pilot-area figures remain team area-based estimates |
+
+## The cultivated-area figure
+
+The pack uses **10.44 million feddan** as Egypt's cultivated land, rounded to 10.4 million in speech and on slides.
+
+- **Definition.** Total cultivated land as CAPMAS counts it: arable land (9.4 million feddan, 89% of the total) plus the non-arable remainder inside the cultivated area (1.0 million feddan). It is not the country's total area, and it is not harvested area.
+- **Source.** CAPMAS, the national statistics agency, reporting 2023 data: 10.44 million feddan in 2023, up from 10.36 million in 2021, a rise of 0.8%. Published 6 January 2025. Reported at https://en.amwalalghad.com/egypts-cultivated-land-expands-to-10-44m-feddans-in-2023-capmas/ (Amwal Al Ghad, 6 January 2025). The underlying bulletin, الزراعة والزمام والملكية الزراعية, is on the CAPMAS site at https://www.capmas.gov.eg/publications/26.
+- **Regional split of the same figure.** Delta 6.6 million feddan (63%), Upper Egypt 3.1 million (29%), and the remainder split between urban and other areas (0.7 million) and border governorates (0.1 million).
+- **Retired.** The earlier 10.5 million figure was a team area-based estimate with no written source. The CAPMAS figure replaces it in this pack.
 
 ## Grading criteria
 

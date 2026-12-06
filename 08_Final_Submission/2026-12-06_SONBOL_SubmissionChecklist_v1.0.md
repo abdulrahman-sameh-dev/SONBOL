@@ -18,7 +18,7 @@ The Trainee Guidance section 17 checklist, answered honestly. An unticked box wi
 ## Before the panel, in order
 
 1. Sign the charter.
-2. Agree the TAM figure and the speaking order.
+2. Agree the speaking order (the TAM figure is settled: 10.44 million feddan, CAPMAS 2023).
 3. Push the pack, and the four traceability tests, on a branch and open a pull request.
 4. Run the six manual test cases and fill the status column.
 5. Rehearse the live demo, including the blocked self-approval screen.

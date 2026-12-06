@@ -18,12 +18,12 @@ The pilot has not run, so this is the closure record for **Phase A** (planning a
 **What to start**
 
 - Writing the evidence before the claim. The requirement statuses and the market figures both travelled further than the evidence behind them, and cost time to correct.
-- Recording a decision the moment it is made. Three decisions (the market figure, the 5-to-8 farm rule, the speaking order) are still open because nobody wrote them down when they came up.
+- Recording a decision the moment it is made. Two decisions (the 5-to-8 farm rule and the speaking order) are still open because nobody wrote them down when they came up. The market figure was a third until the CAPMAS source settled it.
 
 **What to stop**
 
 - Presenting a planned control as an implemented one. Backups, retention and the two-hour token revocation read as working controls in the plan and are not in the code.
-- Letting two documents hold different versions of the same number. The plan says 10.5M feddan and the deck says 10.4M; a reader who compares them finds the gap.
+- Letting two documents hold different versions of the same number. The plan said 10.5M feddan and the deck 10.4M; a reader who compares them finds the gap. The pack now carries one sourced figure, 10.44M (CAPMAS 2023).
 
 **What to continue**
 

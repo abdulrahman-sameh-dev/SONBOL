@@ -5,7 +5,7 @@ Weekly tracker in the format the Trainee Guidance asks for: owner, due date, pri
 | # | Action | Owner | Due | Priority | Status | Evidence |
 |---|---|---|---|---|---|---|
 | A-01 | Sign the charter signature page | Mostafa | Before submission | H | Open | Signed PDF in `01_Charter/` |
-| A-02 | Align the TAM figure between the plan and the deck (D-08) | Mostafa | Before submission | H | Open | One figure in both documents |
+| A-02 | Align the TAM figure between the plan and the deck (D-08) | Mostafa | Before submission | H | Done | D-08 settled 6 Dec 2026 at 10.44M feddan (CAPMAS 2023); the pack carries the figure and its source |
 | A-03 | Correct G1 and G5 wording in the plan to "manual check" | Dr. Taher | Before submission | H | Open | Revised plan section 8 |
 | A-04 | Run and log the six manual test cases | Dr. Taher | Before submission | H | Open | Filled status column in `05_Testing/` |
 | A-05 | Push this pack and the traceability tests on a `docs/submission-pack` branch | Abdulrahman | Before submission | H | Open | Branch and pull request on GitHub |
