@@ -5,7 +5,7 @@ import Link from "next/link";
 import { getDb } from "@/lib/db";
 import { requireUser } from "@/lib/session";
 import { GATES, GATE_LABELS_AR, currentStage, type Gate } from "@/lib/gates";
-import { newCase, logout } from "../actions";
+import { newCase, logout, convertRequestAction } from "../actions";
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
@@ -30,7 +30,9 @@ export default async function Home() {
         <span className="chip ok">{t("مغلقة")}: {counts.DONE ?? 0}</span></div></section>
       <section><h2>{t("طلبات المزارعين الأخيرة")}</h2><table><thead><tr><th>{t("الكود")}</th><th>{t("المزارع")}</th><th>{t("الهاتف")}</th><th>{t("القرية")}</th><th>{t("المحصول")}</th><th>{t("المساحة (فدان)")}</th><th></th></tr></thead><tbody>
         {reqs.map((r) => (<tr key={r.id}><td>{r.code}</td><td>{r.name}</td><td>{r.phone}</td><td>{[r.village, r.governorate].filter(Boolean).join(", ")}</td><td>{r.crop}<br /><small>{r.concern}</small></td><td>{r.area_feddan}</td><td>
-          <Link href={`/cases/${r.case_id}`}>{t("فتح الحالة")}</Link></td></tr>))}
+          {r.case_id
+            ? <Link href={`/cases/${r.case_id}`}>{t("فتح الحالة")}</Link>
+            : canCreate && <form action={convertRequestAction}><input type="hidden" name="id" value={r.id} /><button className="alt">{t("تحويل إلى حالة")}</button></form>}</td></tr>))}
         {reqs.length === 0 && <tr><td colSpan={7}>{t("لا توجد طلبات جديدة")}</td></tr>}</tbody></table></section>
       <section><h2>{t("الحالات")}</h2><table><thead><tr><th>{t("الكود")}</th><th>{t("المزارع")}</th><th>{t("القرية")}</th><th>{t("المحصول")}</th><th>{t("الباقة")}</th><th>{t("المرحلة")}</th></tr></thead><tbody>
         {cases.map((c) => { const st = currentStage(c.gates as Gate[]); return (<tr key={c.id}><td><Link href={`/cases/${c.id}`}>{c.code}</Link></td><td>{c.owner_name}</td><td>{c.village}</td><td>{c.crop}</td><td>{c.package}</td><td>{st === "DONE" ? t("مغلقة") : `${st} ${t(GATE_LABELS_AR[st])}`}</td></tr>); })}
