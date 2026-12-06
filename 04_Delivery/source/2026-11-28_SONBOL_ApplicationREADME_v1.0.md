@@ -1,4 +1,4 @@
-# SONBOL — Application README (as it stands in the repository)
+# SONBOL - Application README (as it stands in the repository)
 
 Copied unchanged from `README.md` at the repository root, commit `5833c04` (28 Nov 2026), so that the project README in this pack can serve as the submission index without losing the application's own run and troubleshooting notes. If the application README changes, update this copy.
 

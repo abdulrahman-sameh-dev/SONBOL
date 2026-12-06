@@ -4,9 +4,9 @@ Covers **Documentation Guidelines section 1 (Project Planning & Management)**: p
 
 | File | Guideline item |
 |---|---|
-| `2026-12-06_SONBOL_ProjectProposal_v1.0.md` | 1 — Project proposal (overview, objectives, scope) + 3 — stakeholder analysis |
-| `2026-12-06_SONBOL_ProjectCharter_v1.0.md` | 1 — Project proposal / charter |
-| `2026-12-06_SONBOL_RolesAndRACI_v1.0.md` | 1 — Task assignment and roles |
-| `2026-12-06_SONBOL_KPIs_v1.0.md` | 1 — KPIs |
+| `2026-12-06_SONBOL_ProjectProposal_v1.0.md` | 1 - Project proposal (overview, objectives, scope) + 3 - stakeholder analysis |
+| `2026-12-06_SONBOL_ProjectCharter_v1.0.md` | 1 - Project proposal / charter |
+| `2026-12-06_SONBOL_RolesAndRACI_v1.0.md` | 1 - Task assignment and roles |
+| `2026-12-06_SONBOL_KPIs_v1.0.md` | 1 - KPIs |
 
 The full approved plan is in `../02_Planning/`.

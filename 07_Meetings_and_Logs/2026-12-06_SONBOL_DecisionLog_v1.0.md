@@ -1,9 +1,9 @@
-# SONBOL — Decision Log
+# SONBOL - Decision Log
 
 | ID | Date | Decision | Basis | Made by | Status |
 |---|---|---|---|---|---|
 | D-01 | 5 Dec 2026 | Budget at completion is EGP 250,000 **including** the EGP 25,000 contingency buffer | Plan v2 budget table and the Excel model both sum to 250,000 with the buffer inside | PM and team | Settled |
-| D-02 | 5 Dec 2026 | Roles: Mostafa PM and finance; Dr. Taher technical and research; Nada operations, QA and closure; Abdulrahman product, technology, security and monitoring & controlling | Plan v2 section 6 and the team's own statements | Team | Settled — one review document mislabels Abdulrahman's role and is superseded |
+| D-02 | 5 Dec 2026 | Roles: Mostafa PM and finance; Dr. Taher technical and research; Nada operations, QA and closure; Abdulrahman product, technology, security and monitoring & controlling | Plan v2 section 6 and the team's own statements | Team | Settled - one review document mislabels Abdulrahman's role and is superseded |
 | D-03 | 5 Dec 2026 | The pilot uses the six case gates G1–G6, and the project uses stage gates SG1–SG3 at weeks 4, 8 and 12 | Plan v2 sections 5 and 8 | Team | Settled |
 | D-04 | 5 Dec 2026 | Defer the native app and group ordering to protect the ceiling (CR-003) | Cost and scope control | CCB | Settled |
 | D-05 | 6 Dec 2026 | The requirement claim is stated as two verified requirements, not seven | Only REQ-004 and REQ-005 are fully verified by automated tests | Team lead | Settled |

@@ -1,4 +1,4 @@
-# SONBOL — Closure and Lessons Learned
+# SONBOL - Closure and Lessons Learned
 
 The pilot has not run, so this is the closure record for **Phase A** (planning and prototype, 14 September – 2 December 2026), not for the project.
 

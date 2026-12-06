@@ -1,4 +1,4 @@
-# SONBOL — Analysis and Design Diagrams
+# SONBOL - Analysis and Design Diagrams
 
 Every diagram below is Mermaid source and renders on GitHub. They describe the system that exists at commit `5833c04` plus the documentation branch; where a behaviour is planned rather than built, the diagram says so.
 
@@ -40,7 +40,7 @@ flowchart LR
   UC4 -.->|includes| G3["Constraint: approver is not the preparer"]
 ```
 
-## 2. Data flow diagram — context level (level 0)
+## 2. Data flow diagram - context level (level 0)
 
 ```mermaid
 flowchart LR
@@ -50,16 +50,16 @@ flowchart LR
   PM([Project manager / sponsor])
   SYS(("SONBOL service<br/>1.0"))
 
-  FO -- "request, payment at G1" --> SYS
-  SYS -- "tracking link, advice, order status" --> FO
-  LB -- "soil report PDF" --> SYS
-  SYS -- "sample dispatch" --> LB
-  SP -- "batch specification, invoice" --> SYS
-  SYS -- "purchase order, deposit confirmation" --> SP
-  SYS -- "KPI, EVM and case status" --> PM
+  FO -->|"request, payment at G1"| SYS
+  SYS -->|"tracking link, advice, order status"| FO
+  LB -->|"soil report PDF"| SYS
+  SYS -->|"sample dispatch"| LB
+  SP -->|"batch specification, invoice"| SYS
+  SYS -->|"purchase order, deposit confirmation"| SP
+  SYS -->|"KPI, EVM and case status"| PM
 ```
 
-## 3. Data flow diagram — level 1
+## 3. Data flow diagram - level 1
 
 ```mermaid
 flowchart TB
@@ -111,14 +111,14 @@ flowchart TB
   D5 -.->|"authorises"| P5
 ```
 
-## 4. Sequence diagram — G3 approval (the control the project is built around)
+## 4. Sequence diagram - G3 approval (the control the project is built around)
 
 ```mermaid
 sequenceDiagram
   autonumber
-  actor E as Engineer (independent)
+  actor E as "Engineer (independent)"
   actor O as Operations staff
-  participant UI as Staff portal (Next.js)
+  participant UI as "Staff portal (Next.js)"
   participant S as Server action
   participant DB as Postgres
 
@@ -132,7 +132,7 @@ sequenceDiagram
   UI->>S: approveRecommendation(caseId)
   S->>DB: read recommendation.prepared_by and current user
   alt current user is the preparer
-    S-->>UI: refusal — self-approval blocked
+    S-->>UI: refusal - self-approval blocked
     Note over S,DB: No gate row is written. This is REQ-005.
   else current user is a different engineer
     S->>DB: insert case_gates(G3, passed_by, passed_at)
@@ -141,7 +141,7 @@ sequenceDiagram
   end
 ```
 
-## 5. Activity diagram — farmer journey
+## 5. Activity diagram - farmer journey
 
 ```mermaid
 flowchart TD
@@ -171,7 +171,7 @@ flowchart TD
   U -- Yes --> W([Case closed into farm history])
 ```
 
-## 6. State diagram — case lifecycle across G1–G6
+## 6. State diagram - case lifecycle across G1–G6
 
 ```mermaid
 stateDiagram-v2

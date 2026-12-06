@@ -1,4 +1,4 @@
-# SONBOL — Roles, Responsibilities and Decision Authority
+# SONBOL - Roles, Responsibilities and Decision Authority
 
 ## Team
 
@@ -11,7 +11,7 @@
 
 Supervisor: Dr. Yasmin El-Sharkawy (academic). Sponsor: DEPI programme, executive approver of gate decisions.
 
-> The role labels above are the ones the team and the deck use. One earlier review document assigns Abdulrahman "Operations, QA & Closure"; that is a drafting error in that document, not the agreed assignment (unconfirmed by the team in writing — confirm at the panel rehearsal).
+> The role labels above are the ones the team and the deck use. One earlier review document assigns Abdulrahman "Operations, QA & Closure"; that is a drafting error in that document, not the agreed assignment (unconfirmed by the team in writing - confirm at the panel rehearsal).
 
 ## Decision authority
 

@@ -1,4 +1,4 @@
-# SONBOL — Requirements, User Stories and Use Cases
+# SONBOL - Requirements, User Stories and Use Cases
 
 ## Actors
 
@@ -18,24 +18,24 @@ Status column is the honest position on 6 Dec 2026, not the aspiration. "Built" 
 
 | ID | Requirement | Priority | Built | Verified |
 |---|---|---|---|---|
-| REQ-001 | Bilingual, no-app, no-login intake completing in 2 minutes or less | Must | Yes | Partially — validation, rate limiting and conversion are tested; no usability timing run |
-| REQ-002 | Tracking code, WhatsApp share and QR PDF receipt | Must | Yes | Not tested — manual QR scan and PDF check required |
-| REQ-003 | Role-based staff back office (admin, operations, field, engineer) | Must | Yes | Partially — role matrix and export authorisation tested; page-level access not tested |
-| REQ-004 | G1–G6 sequence enforced in software, no gate can be skipped | Must | Yes | **Verified** — automated |
-| REQ-005 | The engineer who prepared advice cannot approve it | Must | Yes | **Verified** — automated |
-| REQ-006 | Unique sample ID and chain of custody | Must | Yes | Phase B — barcode audit is a field activity |
+| REQ-001 | Bilingual, no-app, no-login intake completing in 2 minutes or less | Must | Yes | Partially - validation, rate limiting and conversion are tested; no usability timing run |
+| REQ-002 | Tracking code, WhatsApp share and QR PDF receipt | Must | Yes | Not tested - manual QR scan and PDF check required |
+| REQ-003 | Role-based staff back office (admin, operations, field, engineer) | Must | Yes | Partially - role matrix and export authorisation tested; page-level access not tested |
+| REQ-004 | G1–G6 sequence enforced in software, no gate can be skipped | Must | Yes | **Verified** - automated |
+| REQ-005 | The engineer who prepared advice cannot approve it | Must | Yes | **Verified** - automated |
+| REQ-006 | Unique sample ID and chain of custody | Must | Yes | Phase B - barcode audit is a field activity |
 | REQ-007 | Two laboratories and two suppliers with written quotes | Must | n/a | Document, pending SG1 |
 | REQ-008 | Written legal and regulatory confirmation | Must | n/a | Document, pending SG1 |
-| REQ-009 | Page load under 3 seconds on rural 3G | Should | Yes | Not verified — no measurement file exists |
-| REQ-010 | Longitudinal farm history | Should | Yes | Partially — the data query is tested; there is no user-facing history page |
-| REQ-011 | Tokenised no-login privacy, and backups | Must | Partially | Partially — token randomness and consent tested; no backup, restore or retention job |
+| REQ-009 | Page load under 3 seconds on rural 3G | Should | Yes | Not verified - no measurement file exists |
+| REQ-010 | Longitudinal farm history | Should | Yes | Partially - the data query is tested; there is no user-facing history page |
+| REQ-011 | Tokenised no-login privacy, and backups | Must | Partially | Partially - token randomness and consent tested; no backup, restore or retention job |
 | REQ-012 | Geographic group ordering | Could | No | Deferred to Phase 2 (CR-003) |
 
 ## Non-functional requirements
 
 | Area | Requirement | Status |
 |---|---|---|
-| Performance | Page load under 3 s on a throttled 3G profile | Claimed under 2.1 s; **no measurement recorded** — measure and attach the DevTools screenshot, or drop the number |
+| Performance | Page load under 3 s on a throttled 3G profile | Claimed under 2.1 s; **no measurement recorded** - measure and attach the DevTools screenshot, or drop the number |
 | Security | Role-based access; no farmer login; random tracking tokens | Role checks tested; tokens are 128-bit random |
 | Privacy | Consent at intake; public page shows only the stored owner name and gate status | Consent tested; the page shows the owner name as stored and no crop |
 | Reliability | Weekly backups and a restore drill | **Planned, not implemented** |

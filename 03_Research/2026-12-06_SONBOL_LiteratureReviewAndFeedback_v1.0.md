@@ -1,4 +1,4 @@
-# SONBOL — Review Feedback and Response
+# SONBOL - Review Feedback and Response
 
 ## Instructor assessment
 

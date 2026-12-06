@@ -1,4 +1,4 @@
-# SONBOL — KPIs and Success Criteria
+# SONBOL - KPIs and Success Criteria
 
 Two separate sets. Project acceptance measures whether the team delivered the pilot. Business viability measures whether the service deserves to scale. They are not interchangeable, and the pilot does not prove the second.
 

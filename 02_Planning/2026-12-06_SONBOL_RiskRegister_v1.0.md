@@ -1,4 +1,4 @@
-# SONBOL — Risk Register
+# SONBOL - Risk Register
 
 Scoring: probability × impact, each 1–5. Inherent score is before mitigation, residual is after. Scores are planning estimates, not measurements.
 

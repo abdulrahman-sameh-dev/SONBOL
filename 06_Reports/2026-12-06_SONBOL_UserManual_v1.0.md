@@ -1,8 +1,8 @@
-# SONBOL — User Manual (draft v0.1)
+# SONBOL - User Manual (draft v0.1)
 
 Status: **draft, not reviewed by the team and not tested with a real user.** Written from the working prototype at https://sonbol-self.vercel.app on 6 Dec 2026. Do not present it as approved until Nada has walked through it with one person who has never seen the system.
 
-## 1. Farm owner — request a soil analysis
+## 1. Farm owner - request a soil analysis
 
 1. Open **https://sonbol-self.vercel.app** on any phone. No app, no account.
 2. Press the request button on the home page.
@@ -14,7 +14,7 @@ Status: **draft, not reviewed by the team and not tested with a real user.** Wri
 
 If the link is lost, contact the team with your phone number and the tracking code.
 
-## 2. Field staff — record a sample (G1)
+## 2. Field staff - record a sample (G1)
 
 1. Sign in at `/login` with the staff account you were given.
 2. Open the case from `/cases`.
@@ -24,13 +24,13 @@ If the link is lost, contact the team with your phone number and the tracking co
 
 A sample without a label or with a damaged seal must be rejected at this step. The system will not accept a dispatch without the required evidence.
 
-## 3. Operations staff — upload a laboratory report (G2) and release an order (G5)
+## 3. Operations staff - upload a laboratory report (G2) and release an order (G5)
 
 **G2:** open the case, upload the laboratory PDF and enter the sample ID. The system checks that the ID matches the case. A mismatch is rejected and the gate is not passed.
 
 **G5:** the order can be released only when G3 and G4 are passed and no critical issue is open. The 75% deposit is checked by a person before you confirm; the system does not record the money.
 
-## 4. Engineer — approve a recommendation (G3)
+## 4. Engineer - approve a recommendation (G3)
 
 1. Sign in and open the case with a passed G2.
 2. Read the laboratory report and the draft recommendation.
@@ -38,7 +38,7 @@ A sample without a label or with a damaged seal must be rejected at this step. T
 
 If you prepared the draft, the system refuses and explains why. That is deliberate: the engineer who prepares advice cannot approve it. A second, qualified engineer must do it.
 
-## 5. Administrator — manage users
+## 5. Administrator - manage users
 
 1. Sign in with an administrator account.
 2. Open `/users` to create a user, set the role and deactivate a user who has left.
@@ -46,7 +46,7 @@ If you prepared the draft, the system refuses and explains why. That is delibera
 
 Roles: admin, operations, field, engineer. Give each person the smallest role that lets them do their job.
 
-## 6. Manager — read the KPI page and export data
+## 6. Manager - read the KPI page and export data
 
 1. Open `/kpi` for counts and timestamps of cases and gates. The page shows activity, not targets.
 2. Export a CSV from `/api/export/<kind>` where `kind` is one of `cases`, `samples`, `lab_reports`, `recommendations`, `orders`, `follow_ups`, `issues`, `audit`. Only admin and operations can export.

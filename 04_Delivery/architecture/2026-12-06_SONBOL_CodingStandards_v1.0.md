@@ -1,4 +1,4 @@
-# SONBOL — Coding Standards and Naming Conventions
+# SONBOL - Coding Standards and Naming Conventions
 
 The code is TypeScript throughout, formatted with Prettier and linted with ESLint using the Next.js configuration.
 

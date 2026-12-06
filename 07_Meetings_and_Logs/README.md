@@ -4,8 +4,8 @@ Not a numbered section of the Documentation Guidelines. This folder holds the lo
 
 | File | Trainee Guidance section |
 |---|---|
-| `2026-12-06_SONBOL_IssueLog_v1.0.md` | 9 — issue log |
-| `2026-12-06_SONBOL_ChangeLog_v1.0.md` | 12 — change control |
-| `2026-12-06_SONBOL_DecisionLog_v1.0.md` | 9 — decision log |
-| `2026-12-06_SONBOL_StatusReport_v1.0.md` | 14 — progress reporting |
-| `2026-12-06_SONBOL_ActionTracker_v1.0.md` | 19 — weekly action tracker |
+| `2026-12-06_SONBOL_IssueLog_v1.0.md` | 9 - issue log |
+| `2026-12-06_SONBOL_ChangeLog_v1.0.md` | 12 - change control |
+| `2026-12-06_SONBOL_DecisionLog_v1.0.md` | 9 - decision log |
+| `2026-12-06_SONBOL_StatusReport_v1.0.md` | 14 - progress reporting |
+| `2026-12-06_SONBOL_ActionTracker_v1.0.md` | 19 - weekly action tracker |

@@ -1,4 +1,4 @@
-# SONBOL — Action Tracker
+# SONBOL - Action Tracker
 
 Weekly tracker in the format the Trainee Guidance asks for: owner, due date, priority, status and the evidence of completion.
 

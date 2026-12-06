@@ -1,4 +1,4 @@
-# SONBOL — Integrated soil testing, agronomic advisory and organic inputs for smallholder farms
+# SONBOL - Integrated soil testing, agronomic advisory and organic inputs for smallholder farms
 **West Minya / Qattara Depression controlled pilot · DEPI Project Management graduation project**
 
 This repository is the submission pack for the Project Management graduation project (Digital Egypt Pioneers Initiative, Google Project Management track). It contains the project management plan and the full documentation set required by the *Project Documentation Guidelines*. The application source code sits at the repository root (`src/`, `migrations/`, `tests/`).
@@ -7,7 +7,7 @@ This repository is the submission pack for the Project Management graduation pro
 |---|---|
 | Deployed prototype | https://sonbol-self.vercel.app |
 | Presentation (PDF) | [`06_Reports/2026-12-06_SONBOL_Presentation_v1.0.pdf`](06_Reports/2026-12-06_SONBOL_Presentation_v1.0.pdf) |
-| Video demonstration | **Unconfirmed** — the link has not been supplied for this pack (see *Known limitations*) |
+| Video demonstration | **Unconfirmed** - the link has not been supplied for this pack (see *Known limitations*) |
 | Project management plan (EN / AR) | `02_Planning/` |
 | Financial model and tracker (Excel) | `02_Planning/` |
 
@@ -15,7 +15,7 @@ This repository is the submission pack for the Project Management graduation pro
 
 | Role | Name |
 |---|---|
-| Project Manager — Finance and Governance | Mostafa Abdelmawgoud |
+| Project Manager - Finance and Governance | Mostafa Abdelmawgoud |
 | Agricultural Technical and Research Lead | Dr. Taher Kadah |
 | Operations, QA and Closure Lead | Nada Emadeldin |
 | Product, Technology, Security and Monitoring & Controlling Lead | Abdulrahman Sameh |
@@ -48,7 +48,7 @@ npm run db:seed
 npm run dev            # http://localhost:3000
 ```
 
-Configuration: copy `.env.example` to `.env`. `DATABASE_URL` is empty in local development (embedded Postgres in `.pglite`). `SESSION_SECRET` signs login cookies. `ALLOW_SELF_APPROVAL` is a **demo-only flag, default `false`** — see `04_Delivery/architecture/2026-12-06_SONBOL_CodingStandards_v1.0.md` and `CREDITS.md` notes. For production deployment see `04_Delivery/architecture/2026-12-06_SONBOL_DeploymentStrategy_v1.0.md`.
+Configuration: copy `.env.example` to `.env`. `DATABASE_URL` is empty in local development (embedded Postgres in `.pglite`). `SESSION_SECRET` signs login cookies. `ALLOW_SELF_APPROVAL` is a **demo-only flag, default `false`** - see `04_Delivery/architecture/2026-12-06_SONBOL_CodingStandards_v1.0.md` and `CREDITS.md` notes. For production deployment see `04_Delivery/architecture/2026-12-06_SONBOL_DeploymentStrategy_v1.0.md`.
 
 Troubleshooting (Node version, single dev server, damaged `.pglite`, port, stale lock, WSL) is kept in [`04_Delivery/source/2026-11-28_SONBOL_ApplicationREADME_v1.0.md`](04_Delivery/source/2026-11-28_SONBOL_ApplicationREADME_v1.0.md), which is a copy of the application README already in the repository.
 

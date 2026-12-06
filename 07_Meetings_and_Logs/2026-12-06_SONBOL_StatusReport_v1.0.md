@@ -1,4 +1,4 @@
-# SONBOL — Status Report
+# SONBOL - Status Report
 
 **Reporting date:** 6 December 2026 · **Prepared by:** project management support · **Period:** 14 September – 6 December 2026 (Phase A)
 

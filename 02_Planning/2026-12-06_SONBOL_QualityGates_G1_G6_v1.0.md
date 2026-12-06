@@ -1,6 +1,6 @@
-# SONBOL — Case Gates G1 to G6
+# SONBOL - Case Gates G1 to G6
 
-Six gates govern every farm case. They are the project's quality control: each gate has an entry criterion, a named check owner, system evidence, a rejection rule and an exit state. G3 is the hard control — the engineer who prepared the advice cannot approve it.
+Six gates govern every farm case. They are the project's quality control: each gate has an entry criterion, a named check owner, system evidence, a rejection rule and an exit state. G3 is the hard control - the engineer who prepared the advice cannot approve it.
 
 | Gate | Entry criteria | Check owner / approver | System evidence | Rejection criteria | Exit criteria |
 |---|---|---|---|---|---|

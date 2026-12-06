@@ -1,11 +1,11 @@
-# SONBOL — Pre-Submission Checklist
+# SONBOL - Pre-Submission Checklist
 
 The Trainee Guidance section 17 checklist, answered honestly. An unticked box with a reason is worth more than a tick without evidence.
 
 | # | Check | Status | Note |
 |---|---|---|---|
 | 1 | The problem, target users and project objective are clear | ☑ | Proposal and plan section 1 |
-| 2 | The proposed solution is supported by research or evidence | ☑ | 15 structured interviews, 275 feddan, plus a working prototype. The evidence is interest, not paid demand — say so |
+| 2 | The proposed solution is supported by research or evidence | ☑ | 15 structured interviews, 275 feddan, plus a working prototype. The evidence is interest, not paid demand - say so |
 | 3 | Scope, deliverables, requirements and acceptance criteria are documented | ☑ | Plan sections 2 and 6; `04_Delivery/requirements/` |
 | 4 | The schedule, roles, budget and key decisions are summarised | ☑ | Plan sections 6 and 11; decision log |
 | 5 | Testing or validation results are reported honestly, including limitations | ☑ | `05_Testing/`: 12 automated tests pass, 2 of 12 requirements fully verified, manual rows not run |

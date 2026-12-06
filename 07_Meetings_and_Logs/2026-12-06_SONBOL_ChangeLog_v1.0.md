@@ -1,4 +1,4 @@
-# SONBOL — Change Log
+# SONBOL - Change Log
 
 | ID | Date | Change | Reason | Impact (scope, schedule, cost, risk) | Approved by | Status |
 |---|---|---|---|---|---|---|

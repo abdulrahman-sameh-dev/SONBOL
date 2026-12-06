@@ -1,4 +1,4 @@
-# SONBOL — Ethics, Data and Responsible AI Use
+# SONBOL - Ethics, Data and Responsible AI Use
 
 Required by Trainee Guidance section 16.
 

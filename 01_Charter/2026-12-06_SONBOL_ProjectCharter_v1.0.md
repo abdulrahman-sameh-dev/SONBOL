@@ -1,8 +1,8 @@
-# SONBOL — Project Charter
+# SONBOL - Project Charter
 
 | Charter element | Approved specification |
 |---|---|
-| Project title | SONBOL Controlled Agricultural Service Pilot (Qattara Depression — El-Wahat Road) |
+| Project title | SONBOL Controlled Agricultural Service Pilot (Qattara Depression - El-Wahat Road) |
 | Sponsor and supervisor | Project founders / DEPI programme; academic supervisor Dr. Yasmin El-Sharkawy |
 | Project manager | Mostafa Abdelmawgoud, delegated budget authority up to EGP 10,000 per reallocation within the ceiling; above that, or any use of the contingency buffer, the sponsor decides |
 | Business purpose | Validate an asset-light, integrated service that links external laboratory tests, independent engineering advice and verified organic inputs, with a digital record, for smallholder farms on reclaimed land |

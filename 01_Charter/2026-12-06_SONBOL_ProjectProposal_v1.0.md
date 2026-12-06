@@ -1,4 +1,4 @@
-# SONBOL — Project Proposal
+# SONBOL - Project Proposal
 
 | Field | Value |
 |---|---|
@@ -16,10 +16,10 @@ Farmers on newly reclaimed land fertilise by habit. There is no nearby soil test
 
 One controlled service in four steps, run as a 12-week pilot:
 
-1. **Test** — soil sample sent to an accredited external laboratory.
-2. **Advise** — a qualified agricultural engineer reviews the result and approves a recommendation (gate G3). Nothing reaches the farmer before that approval.
-3. **Supply** — verified organic compost, optional. The farmer may buy inputs elsewhere; advice is never tied to a sale.
-4. **Follow up** — a digital farm record of the soil, the recommendation and the outcome.
+1. **Test** - soil sample sent to an accredited external laboratory.
+2. **Advise** - a qualified agricultural engineer reviews the result and approves a recommendation (gate G3). Nothing reaches the farmer before that approval.
+3. **Supply** - verified organic compost, optional. The farmer may buy inputs elsewhere; advice is never tied to a sale.
+4. **Follow up** - a digital farm record of the soil, the recommendation and the outcome.
 
 The model is asset-light: the project owns no laboratory, no compost plant and holds no compost stock.
 

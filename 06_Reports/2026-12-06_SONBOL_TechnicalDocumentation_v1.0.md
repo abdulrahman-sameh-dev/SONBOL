@@ -1,4 +1,4 @@
-# SONBOL — Technical Documentation
+# SONBOL - Technical Documentation
 
 ## System summary
 

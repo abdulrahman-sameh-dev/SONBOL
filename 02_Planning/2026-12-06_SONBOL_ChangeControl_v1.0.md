@@ -1,4 +1,4 @@
-# SONBOL — Change Control
+# SONBOL - Change Control
 
 ## Change Control Board
 

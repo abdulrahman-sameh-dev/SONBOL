@@ -1,4 +1,4 @@
-# SONBOL — Test Plan
+# SONBOL - Test Plan
 
 ## Purpose and scope
 

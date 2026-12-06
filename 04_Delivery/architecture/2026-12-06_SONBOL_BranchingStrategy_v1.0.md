@@ -1,4 +1,4 @@
-# SONBOL — Branching, Commit and Pull Request Strategy
+# SONBOL - Branching, Commit and Pull Request Strategy
 
 ## Branches
 

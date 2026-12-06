@@ -1,4 +1,4 @@
-# SONBOL — Project Plan (reading copy)
+# SONBOL - Project Plan (reading copy)
 
 The submitted plan is `2026-12-05_SONBOL_ProjectManagementPlan_EN_v2.0.docx` (English) and `..._AR_v2.0.docx` (Arabic). This file is a short reading copy so a reviewer can follow the plan without opening Word. Where this file and the submitted plan disagree, the submitted plan governs.
 
@@ -20,7 +20,7 @@ Phase A (planning and prototype) completed 14 Sep – 2 Dec 2026. Phase B (the 1
 
 | WBS | Work package | Deliverable and acceptance | Duration | Depends on | Owner |
 |---|---|---|---|---|---|
-| 1.1 | Initiation and governance | Signed charter and authority matrix | 5 d | — | Mostafa |
+| 1.1 | Initiation and governance | Signed charter and authority matrix | 5 d | - | Mostafa |
 | 1.2 | Zone and pricing validation | Signed zone memo, ≥10 price tests | 10 d | 1.1 (SS) | Dr. Taher |
 | 1.3.1 | Laboratory qualification | 2 written quotes, ≤7-day SLA signed | 15 d | 1.1 | Dr. Taher |
 | 1.3.2 | Supplier qualification | 2 written quotes, lab-tested specs | 15 d | 1.1 | Nada |

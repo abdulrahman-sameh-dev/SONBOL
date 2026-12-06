@@ -1,4 +1,4 @@
-# SONBOL — UI/UX Guidelines and Wireframe Inventory
+# SONBOL - UI/UX Guidelines and Wireframe Inventory
 
 ## Principles
 
@@ -36,8 +36,8 @@ Static wireframes were not produced as images; the working screens are the live 
 | Gold | `#E3A21A` | Highlight, emphasis on a single element |
 | Ink | `#16251B` | Body text on light surfaces |
 | Muted sage | `#55655A` | Secondary text |
-| Font — headings | Space Grotesk | Slide and page headings |
-| Font — body | Inter | Body copy, tables, UI labels |
+| Font - headings | Space Grotesk | Slide and page headings |
+| Font - body | Inter | Body copy, tables, UI labels |
 
 Typography scale: page title 32–40 px, section heading 18–24 px, body 14–16 px, caption 12 px. Line length capped at about 90 characters.
 

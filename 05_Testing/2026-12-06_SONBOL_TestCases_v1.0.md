@@ -1,4 +1,4 @@
-# SONBOL — Test Cases
+# SONBOL - Test Cases
 
 Status values: **Pass (automated)** means an automated test covers it and passes. **Not run** means the case exists and nobody has executed it. **Blocked** means it cannot run yet.
 
@@ -16,13 +16,13 @@ Status values: **Pass (automated)** means an automated test covers it and passes
 | TC-010 | REQ-004 | Critical issue blocks order | Open a critical issue on a case, then attempt the order | Order refused until the issue is resolved | Pass (automated) |
 | TC-011 | REQ-005 | Self-approval blocked | Sign in as the engineer who prepared the recommendation, attempt G3 approval | Refused, no G3 row written, advice not published | Pass (automated) |
 | TC-012 | REQ-005 | Independent approval accepted | Sign in as a different engineer, approve | G3 recorded with the approver's identity, advice published | Pass (automated) |
-| TC-013 | REQ-005 | Demo flag | Set `ALLOW_SELF_APPROVAL=true`, attempt self-approval | Approval succeeds — this proves the flag disables the control; the flag must never be set in production | Documented behaviour (not automated) |
+| TC-013 | REQ-005 | Demo flag | Set `ALLOW_SELF_APPROVAL=true`, attempt self-approval | Approval succeeds - this proves the flag disables the control; the flag must never be set in production | Documented behaviour (not automated) |
 | TC-014 | REQ-006 | Sample identity and custody | Record a sample with a code, date and depth, then attempt dispatch without the photo | Sample saved with G1 evidence; dispatch refused without the required evidence | Pass (automated for the fields); barcode audit **not run** |
-| TC-015 | REQ-009 | 3G page load | Load the status page under a throttled 3G profile in browser dev tools, record the load time | Under 3 seconds | **Not run** — no measurement file exists |
+| TC-015 | REQ-009 | 3G page load | Load the status page under a throttled 3G profile in browser dev tools, record the load time | Under 3 seconds | **Not run** - no measurement file exists |
 | TC-016 | REQ-010 | Farm history query | Create three cases for one farm, retrieve the history | All three cases returned for that farm and no others | Pass (automated, data query only; no user-facing history page exists) |
 | TC-017 | REQ-011 | Token behaviour | Request an unknown token, then request a valid one twice | Unknown token matches nothing; valid token returns only its own case | Pass (automated) |
-| TC-018 | REQ-011 | Backup and restore | Take a backup, delete a record, restore | Record restored, no data loss | **Blocked** — no backup or restore procedure exists |
-| TC-019 | REQ-011 | Retention deletion | Age a case past 12 months, run the deletion policy | Case data removed as specified | **Blocked** — no deletion job exists |
+| TC-018 | REQ-011 | Backup and restore | Take a backup, delete a record, restore | Record restored, no data loss | **Blocked** - no backup or restore procedure exists |
+| TC-019 | REQ-011 | Retention deletion | Age a case past 12 months, run the deletion policy | Case data removed as specified | **Blocked** - no deletion job exists |
 | TC-020 | All | Audit trail | Create and gate a case, then export the audit CSV | Every action recorded with the acting user and time | Pass (automated) |
 | TC-021 | All | User acceptance | A pilot farm owner submits a request and reads the status page unaided | Completes without help; can explain the gate status | **Not run** |
 

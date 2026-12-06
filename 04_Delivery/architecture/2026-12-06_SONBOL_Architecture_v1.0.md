@@ -1,4 +1,4 @@
-# SONBOL — Software Architecture
+# SONBOL - Software Architecture
 
 ## Style
 
@@ -21,7 +21,7 @@ flowchart TB
     SP["Staff portal<br/>/login , /cases , /admin , /users , /kpi"]
   end
 
-  subgraph Vercel["Vercel — Next.js application"]
+  subgraph Vercel["Vercel: Next.js application"]
     RSC["Server components and layouts"]
     ACT["Server actions<br/>src/app/actions.ts"]
     API["Route handlers<br/>/api/export/[kind] , /api/reports/[id]"]
