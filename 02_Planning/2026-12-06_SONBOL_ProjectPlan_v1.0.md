@@ -23,17 +23,17 @@ Phase A (planning and prototype) completed 14 Sep – 2 Dec 2026. Phase B (the 1
 | 1.1 | Initiation and governance | Signed charter and authority matrix | 5 d | - | Mostafa |
 | 1.2 | Zone and pricing validation | Signed zone memo, ≥10 price tests | 10 d | 1.1 (SS) | Dr. Taher |
 | 1.3.1 | Laboratory qualification | 2 written quotes, ≤7-day SLA signed | 15 d | 1.1 | Dr. Taher |
-| 1.3.2 | Supplier qualification | 2 written quotes, lab-tested specs | 15 d | 1.1 | Nada |
+| 1.3.2 | Supplier qualification | 2 written quotes, lab-tested specs | 13 d | 1.1 | Nada |
 | 1.3.3 | Legal and regulatory check | Archived legal clearance memo | 15 d | 1.1 | Mostafa |
-| 1.4.1 | SOPs and G1–G6 controls | SOP manual signed by the PM | 15 d | 1.1 | Dr. Taher |
-| 1.4.2 | Platform and security | 100% pass on negative and 3G tests | 15 d | 1.2 | Abdulrahman |
+| 1.4.1 | SOPs and G1–G6 controls | SOP manual signed by the PM | 14 d | 1.1 | Dr. Taher |
+| 1.4.2 | Platform and security | 100% pass on negative and 3G tests | 14 d | 1.2 | Abdulrahman |
 | 1.4.3 | Kits and dry run | Zero blocking defects in the dry run | 10 d | SG1 | Abdulrahman |
 | 1.5 | Controlled pilot execution | ≥8 complete files, 100% G3 approved | 25 d | 1.4.3 | Nada / Dr. Taher |
 | 1.6 | Evaluation and Gate 3 | Signed Gate 3 report and 12-month model | 5 d | 1.5 | Mostafa |
 
 ## Schedule
 
-A 60-working-day CPM/PERT network over the ten activities above, with the critical path 5 + 15 + 10 + 25 + 5 = 60 days. Activities A2, A4, A6 and A7 carry float of 6, 2, 1 and 6 days; every other activity is critical. A five-day laboratory delay on A3 pushes the finish to day 65 unless the documented recovery is applied (backup laboratory plus parallel evaluation recovers 3 days, weekend field verification recovers 2). Full network, forward and backward pass, and the recovery arithmetic are in the submitted plan section 6 and are shown on the backup slide of the presentation.
+A 60-working-day CPM/PERT network over the ten activities above, with the critical path 5 + 15 + 10 + 25 + 5 = 60 days. Activities A2, A4, A6 and A7 carry float of 5, 2, 1 and 6 days; every other activity is critical. A five-day laboratory delay on A3 pushes the finish to day 65 unless the documented recovery is applied (backup laboratory plus parallel evaluation recovers 3 days, weekend field verification recovers 2). Full network, forward and backward pass, and the recovery arithmetic are in the submitted plan section 6 and are shown on the backup slide of the presentation.
 
 ## Budget
 
@@ -52,3 +52,7 @@ Unit economics: revenue EGP 92,700 per 5-feddan farm; direct variable cost EGP 6
 Cash discipline: the farmer pays the EGP 2,700 analysis and visit fee at G1 and 75% of the compost value as a deposit before the supplier purchase order at G5. Because the deposit (EGP 67,500) exceeds the supplier invoice (EGP 66,000), the project does not fund supplier payables out of the ceiling. Cash remains positive in every month of the four-month model.
 
 **Unconfirmed:** the lab-delay cost is not modelled anywhere in the plan; if asked, the answer is that it is not costed.
+
+## Standalone artifacts added 8 December 2026
+
+Each planning subject now has its own file in this folder, so a reviewer can read one thing at a time without opening the Word plan: `2026-12-08_SONBOL_StakeholderAnalysis_v1.0.md`, `2026-12-08_SONBOL_WBS_v1.0.md`, `2026-12-08_SONBOL_WBSDictionary_v1.0.md`, `2026-12-08_SONBOL_Schedule_v1.0.md`, `2026-12-08_SONBOL_Budget_v1.0.md` and `2026-12-08_SONBOL_RiskManagementPlan_v1.0.md`. This reading copy is otherwise unchanged except for two corrections: A2's float is 5 days, not 6, and the three durations above now match the network (13, 14 and 14 days for 1.3.2, 1.4.1 and 1.4.2).

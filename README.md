@@ -30,7 +30,7 @@ Copy the eight numbered folders, `README.md` and `CREDITS.md` into the repositor
 | Folder | Documentation Guidelines section it covers | Main contents |
 |---|---|---|
 | `01_Charter` | 1 Project Planning & Management | Proposal, charter, roles and RACI, KPIs |
-| `02_Planning` | 1 Project Planning & Management | Project plan (EN/AR), WBS, risk register, G1–G6 gates, change control, ethics, financial model |
+| `02_Planning` | 1 Project Planning & Management | Project plan (EN/AR), stakeholder analysis, WBS and WBS dictionary, schedule, budget, risk management plan and risk register, G1–G6 gates, change control, ethics, financial model |
 | `03_Research` | 2 Literature Review | Instructor review, suggested improvements, grading criteria (open) |
 | `04_Delivery` | 3 Requirements Gathering · 4 System Analysis & Design · 5 Implementation | Requirements, use case/DFD/sequence/activity/state/ER diagrams, architecture, UI/UX, coding standards, branching |
 | `05_Testing` | 6 Testing & Quality Assurance | Test plan, test cases, traceability matrix, bug log |
@@ -80,6 +80,12 @@ Documents follow the Trainee Guidance rule `YYYY-MM-DD_ProjectName_DocumentName_
 | KPIs and success criteria | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `01_Charter/` |
 | Project management plan (EN/AR) | Mostafa Abdelmawgoud | v2.0 | Submitted 5 Dec 2026 | `02_Planning/` |
 | Risk register | Dr. Taher Kadah | v1.0 | Pending team sign-off | `02_Planning/` |
+| Stakeholder analysis and engagement plan | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
+| WBS and crosswalk | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
+| WBS dictionary | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
+| Schedule and critical path | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
+| Budget and cost baseline | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
+| Risk management plan | Mostafa Abdelmawgoud | v1.0 | Pending team sign-off | `02_Planning/` |
 | G1–G6 gate specification | Dr. Taher Kadah | v1.0 | Pending team sign-off | `02_Planning/` |
 | Requirements | Dr. Taher Kadah | v1.0 | Pending team sign-off | `04_Delivery/requirements/` |
 | Analysis and design diagrams | Abdulrahman Sameh | v1.0 | Pending team sign-off | `04_Delivery/analysis-design/` |

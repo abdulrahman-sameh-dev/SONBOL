@@ -4,6 +4,8 @@ Every item the guidelines list, with its status on 6 December 2026 and where the
 
 **Result: 29 of 36 items closed, 4 partial, 3 open.**
 
+**Correction, 8 December 2026.** Item 9 was marked Closed against the proposal, which holds a six-row stakeholder table inside another document rather than a stakeholder analysis of its own. The standalone file named above now answers the item, so the count is unchanged but the evidence is now a deliverable a reviewer can open on its own.
+
 | # | Guideline section and item | Status | Where |
 |---|---|---|---|
 | 1 | 1 Planning - Project proposal (overview, objectives, scope) | Closed | `01_Charter/2026-12-06_SONBOL_ProjectProposal_v1.0.md` |
@@ -14,7 +16,7 @@ Every item the guidelines list, with its status on 6 December 2026 and where the
 | 6 | 2 Literature review - Lecturer feedback and evaluation | Closed | `03_Research/2026-12-06_SONBOL_LiteratureReviewAndFeedback_v1.0.md` |
 | 7 | 2 Literature review - Suggested improvements | Closed | same file (gap-to-response table) |
 | 8 | 2 Literature review - Final grading criteria (mark breakdown) | **Open** | Not supplied by the organizer |
-| 9 | 3 Requirements - Stakeholder analysis | Closed | `01_Charter/2026-12-06_SONBOL_ProjectProposal_v1.0.md` |
+| 9 | 3 Requirements - Stakeholder analysis | Closed | `02_Planning/2026-12-08_SONBOL_StakeholderAnalysis_v1.0.md`: register, power and interest grid, per-gate engagement matrix and communication plan. The proposal and plan section 3 carry the earlier six-row matrix |
 | 10 | 3 Requirements - User stories and use cases | Closed | `04_Delivery/requirements/` and the use case diagram |
 | 11 | 3 Requirements - Functional requirements | Closed | `04_Delivery/requirements/2026-12-06_SONBOL_Requirements_v1.0.md` |
 | 12 | 3 Requirements - Non-functional requirements | Closed | same file (NFR table) |
